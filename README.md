@@ -6,13 +6,13 @@ The area of the square is 4, and the area of the circle is just pi ($A=\pi r^2$)
 It is possible to estimate the areas of both the circle and the whole square by generating random points within the shape (essentially throwing darts at a square board with a circle in it). The total amount of points (darts) is approximately the area of the square (4), while the total amount of points within the circle itself is approximately the area of the circle (pi). Thus the ratio of the areas of the square and circle are:
 
 $$
-\frac{\pi}{4} ≈ \frac{\text{points within the circle}}{total number of points}
+\frac{\pi}{4} ≈ \frac{\text{points within the circle}}{\text{total number of points}}
 $$
 
 Therefore, rearranging for pi:
 
 $$
-\pi ≈ 4(\frac{\text{points within the circle}}{total number of points})
+\pi ≈ 4(\frac{\text{points within the circle}}{\text{total number of points}})
 $$
 
 These are examples of estimations of pi with increasing amounts of random points generated:
